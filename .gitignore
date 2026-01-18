@@ -1,0 +1,32 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node (for starters)
+node_modules/
+dist/
+.next/
+
+# Testing
+coverage/
+playwright-report/
+test-results/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Screenshots (keep final only)
+screenshots/iteration-*/
+!screenshots/final/
+
+# Logs
+*.log
+npm-debug.log*
